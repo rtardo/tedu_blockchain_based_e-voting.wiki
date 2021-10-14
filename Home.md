@@ -2,7 +2,7 @@
 
 **This Wiki page includes:**
 
-* Project Proposal
+* [Project Proposal](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Project-Proposal)
 * Project  Specifications Report
 * Analysis Report
 * High-Level Design Report
