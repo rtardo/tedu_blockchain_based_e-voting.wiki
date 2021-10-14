@@ -17,7 +17,5 @@ Jury:
 Haydar Çukurtepe
 Ulaş Güleç
  
-Website URL:
- 
  
 
