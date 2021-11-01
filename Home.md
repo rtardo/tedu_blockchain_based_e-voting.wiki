@@ -3,7 +3,7 @@
 **This Wiki page includes:**
 
 * [Project Proposal](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Project-Proposal)
-* Project  Specifications Report
+* [Project  Specifications Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Project-Specification-Report)
 * Analysis Report
 * High-Level Design Report
 * Backlog
