@@ -87,7 +87,7 @@ _Scenario 3:_
 _**Use Case Model**_
             
 Voting
-![](https://imgur.com/a/VwJKH2z)
+![](https://i.imgur.com/SkGKKlV.png)
 
 Creating Elections
 
