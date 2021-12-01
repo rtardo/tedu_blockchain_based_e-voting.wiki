@@ -4,7 +4,7 @@
 
 * [Project Proposal](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Project-Proposal)
 * [Project  Specifications Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Project-Specification-Report)
-* Analysis Report
+* [Analysis Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Analysis-Report)
 * High-Level Design Report
 * Backlog
 
