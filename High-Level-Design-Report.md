@@ -35,7 +35,11 @@ Adaptability: The system should be open to usage in every field that wants to us
 
 ### Overview
 
+We should say that the project will be completed by dealing with up-to-date technologies and not conventional methods. The reason for this is that the project is dependent on a type of blockchain technology, ethereum. Thus, software architectural features differ this project from a “customary” web application. Nevertheless, this will not cause any difficulties for the end-users (voter, admin, and electoral authority) as the use cases and GUI are quite simple and limited.
 
+![](https://i.imgur.com/EPGmIGp.png)
+
+![](https://i.imgur.com/GDbshSf.png)
 
 
 
@@ -64,6 +68,9 @@ Our voting results reside on each node of the blockchain. It’s okay but as the
 
 ### Persistent Data Management
 
+This project does not employ a “usual” database. (However the access to the governmental database is required to the ID number and the password check, it is not a part of our proposed system.)
+Decentralized storage, unlike a centralized server, consists of a peer-to-peer network of user-operators. That network stores some amount of the total data. For instance, votes are stored in the “nodes” of ethereum. This creates a powerful data storage and sharing environment because the data is stored across computers on the same network. Also, a log of activities, called a ledger, is saved too. This is where the strength of blockchain comes from because saving data with a ledger throughout the network minimizes the risk of data loss. With this feature, storage of persistent data is ensured. But here is a drawback: each node must be ready to store all of the data. Hence, in case of a great data expansion, continue running nodes become inefficient and system maintenance becomes too expensive. It is known that the Ethereum chain is around 1 TB. Since our system will be for election and voting purposes, it should be considered that it will not occupy a high volume area in this chain. Furthermore, the chain expands when new data is added to the end, requiring each node to reproduce all of the embedded data. This concept, which prevents the mentioned situation, is called blockchain-based persistence. 
+Persistent data include the votes from the voter,  and the information kept within the Ethereum chain. When a voter votes, the choice is saved to Ethereum. The votes are saved as Enums. Votes stay on the Ethereum with no limitation of time and space, as explained before. The votes are going to be visible only to the electoral authorities since they are authorized for counting votes. Others cannot access the results without the permission of the electoral authorities.
 
 
 
