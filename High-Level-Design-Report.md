@@ -45,10 +45,13 @@ For the Voting App part, we selected a three-tier architectural style: interface
 AppClient provides an interface to officers and voters on the interface section. Voters need to sign with their private keys to be able to submit their vote transaction to the Ethereum blockchain. EtheriumSigner is a login service and it handles this signing process.
 EtheriumProvider is a gateway between the front-end and the back-end. When we want to interact with the data and smart contracts on a blockchain, we need to read one of the nodes on the blockchain . EtheriumProvider does it and AppClient can get the state on the blockchain thanks to EtheriumProvider.
 DistributedDataStorage is a secondary chain solution(off-chain) and it serves for storing and accessing the data in a P2P network.
-![](https://imgur.com/a/zXKJxwQ)
+
+![](https://i.imgur.com/P1cESiP.png)
+
 b)Blockchain
 SmartContracts provides the logic behind the app. EtheriumVirtualMachine executes SmartContracts, processes the state changes and ensures that all the nodes are at the same state.
 
+![](https://i.imgur.com/1OMkEhf.png)
 
 ### Hardware/Software Mapping
 
@@ -57,7 +60,7 @@ We know that we need the EtheriumProvider to connect to the Etherium Blockchain.
 Our voting results reside on each node of the blockchain. It’s okay but as the number of voters increases, the cost of the app always increases. Because more users use the app, more costly it will be to maintain the state of the blockchain. Therefore we need DistributedDataStorage like IPFS. As it works like a distributed file system, it will be decentralized.
 
 
-
+![](https://i.imgur.com/0MWZM4q.png)
 
 ### Persistent Data Management
 
