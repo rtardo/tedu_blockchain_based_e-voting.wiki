@@ -38,7 +38,7 @@ The system design should include both the probable amount of hardware and softwa
 ### Ballot.sol
 * It’s the logic layer of the dApp.
 * After its compilation, bytecode(for blockchain) and ABI(application binary interface. For interacting with other apps) are created.
-* ### Compile.js
+### Compile.js
 * It imports modules for finding the path of the smart contract and reading and compiling(Solc) it.
 * It reads and compiles the smart contract.
 * It makes outputs of the compiled smart contract open to outer classes.
