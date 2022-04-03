@@ -68,7 +68,7 @@ The system design should include both the probable amount of hardware and softwa
 * It imports Truffle, Web3 modules to connect an online network through the byte code and the abi.
 * It imports React and React Native modules to create react native components.
 * It prompts a sign in screen for users to login using requestAccount() function.
-* It calls deploy() function to initialize to the smart contract after calling requestAccount() and sets contract and ballootData states by calling the smart contract, in the useEffect() hook function. Lastly, it returns addCandidate button along with CreateBalloot and ListBalloot components as a view(<View> is an equivalent of  <div> in html).
+* It calls deploy() function to initialize to the smart contract after calling requestAccount() and sets contract and ballootData states by calling the smart contract, in the useEffect() hook function. Lastly, it returns addCandidate button along with CreateBalloot and ListBalloot components as a view(<View> is an equivalent of "<div>" tag in html).
 
 ### ListBalloot.jsx(Component)
 * It increments the voter count of the candidate with the given id in the smart contract by using vote() function.
