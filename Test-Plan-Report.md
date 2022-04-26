@@ -1,5 +1,6 @@
 # E-VOTING SYSTEM USING BLOCKCHAIN
-TEST PLAN
+# TEST PLAN
+
 For our system to give expected results, we need to think about and create lots of test
 cases. We are all planning to take part in the testing process to really understand the whole
 system and provide solutions accordingly. First, we are going to test our contract that makes
