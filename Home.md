@@ -7,6 +7,7 @@
 * [Analysis Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Analysis-Report)
 * [High-Level Design Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/High-Level-Design-Report)
 * [Low-Level Design Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Low-Level-Design-Report)
+* Test Plan Report
 
 * Backlog
 
