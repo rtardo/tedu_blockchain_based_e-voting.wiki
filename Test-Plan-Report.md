@@ -120,3 +120,21 @@ address as a voter. At this point the system should throw an error. For further 
 admin votes as a voter. After receiving the error, the parties' vote totals are compared to the
 prior state's vote totals. If the vote totals remain consistent, it is apparent that unauthorized
 users are unable to vote (as mentioned in the previous test).
+
+***
+
+## Test09: Check that a voter can’t vote more than once
+
+To ensure vote integrity, we have to be 100% sure that voters can not vote more than once. After a user who is eligible to vote, gives his/her vote, the function that handles voting operation must throw exception with a message on the second try. Also, we should check whether votingState attribute of a user changes or not after voting.
+ 
+***
+
+## Test10: Check that there must be at least 2 party to elections start
+
+An election with just one candidate would be absurd. That’s why an election with just one candidate shouldn’t be initiated. We check this condition on constructor function. Therefore, we can test this case by starting a contract with just one candidate.If all goes well, an instance of the contract can not be initiated and an exception is thrown with a predetermined message.
+ 
+***
+
+## Test11: Check whether there aren’t  more than one winner party
+
+There can be more than one candidate with the highest number of votes in an election. In this condition, the function that declares winner, must give string of draw as a result. Let’s say we have an election with two candidates: A and B. Also, We have two valid voter accounts. One votes for candidate A and other votes for B. After setting up the environment the way we want, if the resulting function gives A or B as a result, it means that test fails.
