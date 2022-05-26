@@ -9,7 +9,7 @@
 * [Low-Level Design Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Low-Level-Design-Report)
 * [Test Plan Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Test-Plan-Report)
 * [Final Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Final-Report)
-* [Project Poster]()
+* [Project Poster](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Project-Poster)
 
 * Backlog
 
