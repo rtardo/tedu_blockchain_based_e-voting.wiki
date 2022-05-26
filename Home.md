@@ -10,7 +10,8 @@
 * [Test Plan Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Test-Plan-Report)
 * [Final Report](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Final-Report)
 * [Project Poster](https://github.com/rtardo/tedu_blockchain_based_e-voting/wiki/Project-Poster)
-
+* [Project Video](https://drive.google.com/file/d/1ruBFFam34kGxpCu7m-UjejmnwddV1gK6/view?usp=sharing)
+* [Project Demo](https://reactvotingdapp.onrender.com/)
 * Backlog
 
 ### Members
